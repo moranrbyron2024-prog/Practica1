@@ -1,0 +1,12 @@
+/* Separadores */
+hr {
+    border: none;
+    border-top: 1px solid #D9E1ED;
+    margin: 20px 0;
+}
+
+/* Texto */
+p {
+    line-height: 1.6;
+    color: #4A5260;
+}

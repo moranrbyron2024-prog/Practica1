@@ -1,0 +1,113 @@
+
+/* Diseño general del menú */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F1F4F9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #343B46;
+}
+
+/* Título principal */
+h1 {
+    font-family: "PressStart2P-Regular";
+    color: #1F355E;
+    font-size: 20px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+}
+
+/* Segundo título */
+h2 {
+    font-family: "EduQLDHand-VariableFont_wght";
+    color: #FFFFFF;
+    background-color: #263F70;
+    font-size: 20px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+/* Párrafos */
+p {
+    font-family: "Merriweather_48pt-Italic";
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.6;
+    color: #4A5260;
+}
+
+/* Tipografías personalizadas */
+@font-face {
+    font-family: "EduQLDHand-VariableFont_wght";
+    src: url("../Fonts/EduQLDHand-VariableFont_wght.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Merriweather_48pt-Italic";
+    src: url("../Fonts/Merriweather_48pt-Italic.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "PressStart2P-Regular";
+    src: url("../Fonts/PressStart2P-Regular.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Botón Sección 2 */
+.boton-seccion2 {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 1000;
+
+    padding: 11px 22px;
+
+    background-color: #263F70;
+    color: #FFFFFF;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+
+    text-decoration: none;
+    border: 2px solid #1F355E;
+    border-radius: 8px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.boton-seccion2:hover {
+    background-color: #1abc9c;
+    border-color: #15967d;
+    color: #FFFFFF;
+
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+/* Animación de entrada de los resultados */
+.resultados-entrada {
+    animation: aparecerResultados 0.45s ease-out;
+}
+
+@keyframes aparecerResultados {
+    from {
+        opacity: 0;
+        transform: translateX(70px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

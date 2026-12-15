@@ -1,0 +1,97 @@
+/* Diseño exclusivo de la sección de productos: tarjetas con imagen y datos laterales */
+.productos-panel {
+    width: min(1120px, 94%);
+    margin: 32px auto;
+    padding: 28px;
+    box-sizing: border-box;
+    color: #243b5a;
+    background: #ffffff;
+    border: 1px solid #e1e8f2;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(29, 55, 91, 0.10);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.productos-panel .productos-encabezado { margin-bottom: 24px; text-align: left; }
+.productos-panel .productos-etiqueta {
+    display: inline-block; margin-bottom: 8px; padding: 6px 12px;
+    border-radius: 20px; background: #e9efff; color: #3156ad;
+    font-size: 11px; font-weight: 800; letter-spacing: 1.2px;
+}
+.productos-panel .productos-encabezado h2 { margin: 0 0 7px; color: #203b68; font-size: 27px; }
+.productos-panel .productos-encabezado p { margin: 0; color: #718096; font-size: 14px; }
+.productos-panel .productos-lista { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.productos-panel .producto-tarjeta {
+    display: grid; grid-template-columns: 260px minmax(0, 1fr); align-items: stretch;
+    gap: 25px; padding: 18px; overflow: hidden; background: #f8faff;
+    border: 1px solid #e1e8f3; border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(32, 59, 104, 0.06);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.productos-panel .producto-tarjeta:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(32, 59, 104, 0.12); }
+.productos-panel .producto-imagen-marco {
+    display: flex; min-height: 230px; align-items: center; justify-content: center;
+    padding: 12px; box-sizing: border-box; overflow: hidden; background: #fff;
+    border: 1px solid #e6ebf3; border-radius: 12px;
+}
+.productos-panel .producto-imagen { display: block; width: 100%; height: 230px; object-fit: contain; }
+.productos-panel .producto-contenido { display: flex; min-width: 0; flex-direction: column; justify-content: center; padding: 5px 8px 5px 0; }
+.productos-panel .producto-titulo-fila {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 18px;
+    padding-bottom: 17px; border-bottom: 1px solid #e5eaf2;
+}
+.productos-panel .producto-codigo { display: block; margin-bottom: 7px; color: #7183a1; font-size: 11px; font-weight: 800; letter-spacing: 1px; }
+.productos-panel .producto-nombre { margin: 0; color: #203b68; font-size: 23px; font-weight: 750; overflow-wrap: anywhere; }
+.productos-panel .producto-precio { flex-shrink: 0; padding: 9px 13px; border-radius: 10px; background: #e8f5ed; color: #21804b; font-size: 19px; font-weight: 800; white-space: nowrap; }
+.productos-panel .producto-atributos { display: flex; flex-wrap: wrap; gap: 14px; padding: 18px 0; }
+.productos-panel .producto-atributo { display: flex; min-width: 150px; flex-direction: column; align-items: flex-start; gap: 8px; }
+.productos-panel .atributo-etiqueta { color: #78869a; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+.productos-panel .producto-tipo, .productos-panel .producto-stock { display: inline-block; padding: 8px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; }
+.productos-panel .producto-tipo { background: #e9efff; color: #3156ad; }
+.productos-panel .producto-stock { background: #e8f5ed; color: #287747; }
+.productos-panel .producto-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 14px; border-top: 1px solid #e5eaf2; }
+.productos-panel .producto-boton { display: inline-block; padding: 10px 17px; border-radius: 8px; font-size: 12px; font-weight: 800; text-decoration: none; transition: transform .2s ease, filter .2s ease; }
+.productos-panel .producto-boton:hover { transform: translateY(-2px); filter: brightness(.96); }
+.productos-panel .producto-eliminar { background: #fff0ef; color: #bd4545; }
+.productos-panel .producto-modificar { background: #e8efff; color: #3156ad; }
+@media (max-width: 720px) {
+    .productos-panel { width: 96%; margin: 20px auto; padding: 17px; }
+    .productos-panel .producto-tarjeta { grid-template-columns: 1fr; gap: 16px; padding: 14px; }
+    .productos-panel .producto-imagen-marco { min-height: 210px; }
+    .productos-panel .producto-imagen { height: 210px; }
+    .productos-panel .producto-contenido { padding: 0; }
+    .productos-panel .producto-nombre { font-size: 20px; }
+    .productos-panel .producto-precio { font-size: 16px; }
+}
+/* =================================
+   ANIMACIÓN EXCLUSIVA DE PRODUCTOS
+================================= */
+
+.producto-tarjeta {
+    opacity: 0;
+    animation: productoAparecer 0.8s ease-out forwards;
+    transform-origin: center;
+}
+
+@keyframes productoAparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(45px) scale(0.85);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(-8px) scale(1.03);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Animación al pasar el cursor */
+
+.producto-tarjeta:hover {
+    transform: translateY(-6px) scale(1.02);
+    transition: transform 0.3s ease;
+}

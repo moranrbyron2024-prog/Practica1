@@ -1,0 +1,159 @@
+A
+/* Diseño general de las tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    background-color: #FFFFFF;
+    border: 2px solid #203C91;
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 5px 15px rgba(32, 60, 145, 0.15);
+}
+
+/* Título de la tabla */
+table caption {
+    font-size: 23px;
+    font-weight: bold;
+    color: #203C91;
+    padding: 15px;
+}
+
+/* Encabezados */
+table th {
+    background-color: #203C91;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+    border: 1px solid #FFFFFF;
+    font-size: 14px;
+}
+
+/* Celdas */
+table td {
+    padding: 12px;
+    text-align: center;
+    color: #203C91;
+    border: 1px solid #8FADEB;
+    font-size: 14px;
+    word-wrap: break-word;
+}
+
+/* Filas alternadas */
+table tr:nth-child(even) {
+    background-color: #DCE8FF;
+}
+
+table tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+/* Efecto al pasar el cursor */
+table tbody tr:hover {
+    background-color: #B8CEFA;
+    transition: background-color 0.3s ease;
+}
+
+/* Columnas */
+table td .anchoColumna {
+    width: 150px;
+}
+
+/* Imágenes */
+table td img {
+    max-width: 80px;
+    max-height: 80px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Enlaces */
+table td a {
+    color: #3155B8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+table td a:hover {
+    color: #E63964;
+    text-decoration: underline;
+}
+
+/* Botones */
+table td button,
+table td input[type="submit"] {
+    background-color: #3155B8;
+    color: #FFFFFF;
+    border: 1px solid #203C91;
+    border-radius: 6px;
+    padding: 8px 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+table td button:hover,
+table td input[type="submit"]:hover {
+    background-color: #203C91;
+}
+
+/* Adaptación para celulares */
+@media screen and (max-width: 768px) {
+
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    table th,
+    table td {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    table caption {
+        font-size: 19px;
+    }
+}
+table {
+  border: 1px solid #ccc;
+  border-collapse: collapse;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  table-layout: fixed;
+}
+
+table caption {
+  font-size: 1.5em;
+  margin: .5em 0 .75em;
+}
+
+table tr {
+  background-color: #f8f8f8;
+  border: 1px solid #ddd;
+  padding: .35em;
+}
+
+table th{
+  background-color: #000;
+  color:#fff;
+}
+
+tr:hover{background-color: yellow;}
+
+table td {
+  padding: .625em;
+  text-align: center;
+  word-wrap: break-word;
+}
+table td .anchoColumna{
+	width:150px;
+}
+table td img{
+  max-width: 70px;
+}
+
+
+
